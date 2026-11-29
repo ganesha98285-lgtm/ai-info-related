@@ -536,7 +536,8 @@
   "Goldman says AI layoffs are starting to leave a 'long-lasting'... #shorts",
   "Billionaire David Tepper of Appaloosa Management Has 65% of... #shorts",
   "Bumitama Agri (SGX:P8Z) Stock Looks Fully Priced On Current... #shorts",
-  "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts"
+  "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts",
+  "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1074,7 +1075,8 @@
   "This just moved the whole market.",
   "Everyone is talking about this today.",
   "Nobody saw this coming today.",
-  "Nobody saw this coming today."
+  "Nobody saw this coming today.",
+  "Here is what just happened."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4213,7 +4215,13 @@
   "That is the headline people are reacting to right now.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
-  "Details like these get quoted out of context all the time, so the original sources are linked below."
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+  "Dow rallies nearly 600 points to close out best week since 2022: Live updates &nbsp;&nbsp; CNBC",
+  "Here is why it is getting so much attention.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8782,11 +8790,23 @@
   "px38987457": "2026-11-28",
   "px9335821": "2026-11-28",
   "px9462911": "2026-11-28",
-  "px8828862": "2026-11-28"
+  "px8828862": "2026-11-28",
+  "px34049703": "2026-11-29",
+  "px39310474": "2026-11-29",
+  "px37132231": "2026-11-29",
+  "px28831667": "2026-11-29",
+  "px40056430": "2026-11-29",
+  "px39568411": "2026-11-29",
+  "px8458688": "2026-11-29",
+  "px33192050": "2026-11-29",
+  "px32636782": "2026-11-29",
+  "px3139869": "2026-11-29",
+  "px20495880": "2026-11-29",
+  "px39295320": "2026-11-29"
  },
  "thumb_styles": {
   "0-0": 12,
-  "0-1": 11,
+  "0-1": 12,
   "0-2": 11,
   "0-3": 11,
   "0-4": 11,
@@ -13064,6 +13084,14 @@
    "title": "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts",
    "hook": "Nobody saw this coming today.",
    "date": "2026-11-28",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "0lTPkNO02q8",
+   "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts",
+   "hook": "Here is what just happened.",
+   "date": "2026-11-29",
    "views": 0,
    "likes": 0
   }
@@ -18024,6 +18052,16 @@
     "https://uwbadgers.com/news/2026/11/26/volleyball-no-8-badgers-fall-to-nebraska-in-b1g-tournament-championship"
    ],
    "date": "2026-11-28"
+  },
+  {
+   "headline": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+   "urls": [
+    "https://www.nytimes.com/athletic/7817678/2026/11/27/jim-mora-colorado-state-letter-concerns/",
+    "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaV9fVGc1U0N0T2RTekJOb2pTNm9Hb0JGemdDQ0w2S1JIdExKYmwyMmZ1N2hTYVJQWFk1LTVJTHZCQlJCZWdZUk01Q0ZRVEVmUGpfa3p0endtNlQwc2pfdkVWMmJocjMtUE4zNDBjeEdMUnVlY2FTbHV1NlRuZXR2cUs0Ti1STEMwZHp6TmJRanZiaGZJ?oc=5"
+   ],
+   "date": "2026-11-29"
   }
  ]
 }
