@@ -537,7 +537,8 @@
   "Billionaire David Tepper of Appaloosa Management Has 65% of... #shorts",
   "Bumitama Agri (SGX:P8Z) Stock Looks Fully Priced On Current... #shorts",
   "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts",
-  "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts"
+  "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts",
+  "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1076,7 +1077,8 @@
   "Everyone is talking about this today.",
   "Nobody saw this coming today.",
   "Nobody saw this coming today.",
-  "Here is what just happened."
+  "Here is what just happened.",
+  "Here is the update you actually need."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4221,7 +4223,14 @@
   "Here is why it is getting so much attention.",
   "If you only remember one thing from the feed today, let it be this particular story right here.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
-  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
+  "Save this one so you can come back to it when the next update lands.",
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "We are watching how this develops through the day.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8802,12 +8811,30 @@
   "px32636782": "2026-11-29",
   "px3139869": "2026-11-29",
   "px20495880": "2026-11-29",
-  "px39295320": "2026-11-29"
+  "px39295320": "2026-11-29",
+  "px34342666": "2026-11-29",
+  "px39459371": "2026-11-29",
+  "px34336884": "2026-11-29",
+  "px15440319": "2026-11-29",
+  "px16456773": "2026-11-29",
+  "px5670796": "2026-11-29",
+  "px28219748": "2026-11-29",
+  "px16565203": "2026-11-29",
+  "px39642236": "2026-11-29",
+  "px26100249": "2026-11-29",
+  "px36818687": "2026-11-29",
+  "px7767460": "2026-11-29",
+  "px6521500": "2026-11-29",
+  "px32928952": "2026-11-29",
+  "px20736942": "2026-11-29",
+  "px4864927": "2026-11-29",
+  "px8246773": "2026-11-29",
+  "px40807352": "2026-11-29"
  },
  "thumb_styles": {
   "0-0": 12,
   "0-1": 12,
-  "0-2": 11,
+  "0-2": 12,
   "0-3": 11,
   "0-4": 11,
   "0-5": 11,
@@ -13091,6 +13118,14 @@
    "video_id": "0lTPkNO02q8",
    "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts",
    "hook": "Here is what just happened.",
+   "date": "2026-11-29",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "sNz_1LhDSC4",
+   "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts",
+   "hook": "Here is the update you actually need.",
    "date": "2026-11-29",
    "views": 0,
    "likes": 0
@@ -18060,6 +18095,13 @@
     "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaV9fVGc1U0N0T2RTekJOb2pTNm9Hb0JGemdDQ0w2S1JIdExKYmwyMmZ1N2hTYVJQWFk1LTVJTHZCQlJCZWdZUk01Q0ZRVEVmUGpfa3p0endtNlQwc2pfdkVWMmJocjMtUE4zNDBjeEdMUnVlY2FTbHV1NlRuZXR2cUs0Ti1STEMwZHp6TmJRanZiaGZJ?oc=5"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "headline": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
+   "urls": [
+    "https://www.mlb.com/news/luis-arraez-yankees-contract"
    ],
    "date": "2026-11-29"
   }
