@@ -538,7 +538,8 @@
   "Bumitama Agri (SGX:P8Z) Stock Looks Fully Priced On Current... #shorts",
   "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts",
   "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts",
-  "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts"
+  "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts",
+  "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1078,7 +1079,8 @@
   "Nobody saw this coming today.",
   "Nobody saw this coming today.",
   "Here is what just happened.",
-  "Here is the update you actually need."
+  "Here is the update you actually need.",
+  "Stay till the end for the part people missed."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4230,7 +4232,11 @@
   "We are watching how this develops through the day.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
-  "If you only remember one thing from the feed today, let it be this particular story right here."
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
+  "Delta Lea Goodrem is an Australian singer, songwriter and actress.",
+  "She has a total of nine number-one singles and 17 top-ten hits on the ARIA Singles Chart.",
+  "She has sold over eight million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8829,13 +8835,19 @@
   "px20736942": "2026-11-29",
   "px4864927": "2026-11-29",
   "px8246773": "2026-11-29",
-  "px40807352": "2026-11-29"
+  "px40807352": "2026-11-29",
+  "px38220120": "2026-11-30",
+  "px19492425": "2026-11-30",
+  "px36251596": "2026-11-30",
+  "px7583290": "2026-11-30",
+  "px7583177": "2026-11-30",
+  "px32175647": "2026-11-30"
  },
  "thumb_styles": {
   "0-0": 12,
   "0-1": 12,
   "0-2": 12,
-  "0-3": 11,
+  "0-3": 12,
   "0-4": 11,
   "0-5": 11,
   "0-6": 11,
@@ -13127,6 +13139,14 @@
    "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts",
    "hook": "Here is the update you actually need.",
    "date": "2026-11-29",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "Gt8WxpXKRhA",
+   "title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts",
+   "hook": "Stay till the end for the part people missed.",
+   "date": "2026-11-30",
    "views": 0,
    "likes": 0
   }
@@ -18104,6 +18124,14 @@
     "https://www.mlb.com/news/luis-arraez-yankees-contract"
    ],
    "date": "2026-11-29"
+  },
+  {
+   "headline": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
+   "urls": [
+    "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
+    "https://en.wikipedia.org/wiki/Delta_Goodrem"
+   ],
+   "date": "2026-11-30"
   }
  ]
 }
