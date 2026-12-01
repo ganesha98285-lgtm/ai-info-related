@@ -539,7 +539,8 @@
   "Big Ten Championship Game scenarios: Iowa's win over Nebraska... #shorts",
   "The S&P 500 Index Recently Fell to Its Lowest Level Since the... #shorts",
   "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez... #shorts",
-  "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts"
+  "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts",
+  "Dennis Wilson #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1080,7 +1081,8 @@
   "Nobody saw this coming today.",
   "Here is what just happened.",
   "Here is the update you actually need.",
-  "Stay till the end for the part people missed."
+  "Stay till the end for the part people missed.",
+  "This is blowing up right now."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4236,7 +4238,13 @@
   "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
   "Delta Lea Goodrem is an Australian singer, songwriter and actress.",
   "She has a total of nine number-one singles and 17 top-ten hits on the ARIA Singles Chart.",
-  "She has sold over eight million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards."
+  "She has sold over eight million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards.",
+  "Brian Douglas Wilson was an American musician, singer, songwriter and record producer who co-founded the Beach Boys.",
+  "Widely regarded as one of the most innovative and significant figures in the history of popular music, his work was distinguished for its high production values and compl",
+  "He is considered the first rock producer to apply the studi",
+  "Dennis Wilson",
+  "Widely regarded as one of the most innovative and significant figures in the history of popular music, his work was distinguished for its high production values and complex harmonies, orchestrations, and vocal arrangemen",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8841,14 +8849,26 @@
   "px36251596": "2026-11-30",
   "px7583290": "2026-11-30",
   "px7583177": "2026-11-30",
-  "px32175647": "2026-11-30"
+  "px32175647": "2026-11-30",
+  "px40711837": "2026-12-01",
+  "px41325105": "2026-12-01",
+  "px7688135": "2026-12-01",
+  "px8086207": "2026-12-01",
+  "px7817207": "2026-12-01",
+  "px7278686": "2026-12-01",
+  "px31160161": "2026-12-01",
+  "px8508647": "2026-12-01",
+  "px8117056": "2026-12-01",
+  "px8458660": "2026-12-01",
+  "px36624081": "2026-12-01",
+  "px10341427": "2026-12-01"
  },
  "thumb_styles": {
   "0-0": 12,
   "0-1": 12,
   "0-2": 12,
   "0-3": 12,
-  "0-4": 11,
+  "0-4": 12,
   "0-5": 11,
   "0-6": 11,
   "0-7": 11,
@@ -13147,6 +13167,14 @@
    "title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts",
    "hook": "Stay till the end for the part people missed.",
    "date": "2026-11-30",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "BdyWt3RtE_E",
+   "title": "Dennis Wilson #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-01",
    "views": 0,
    "likes": 0
   }
@@ -18132,6 +18160,15 @@
     "https://en.wikipedia.org/wiki/Delta_Goodrem"
    ],
    "date": "2026-11-30"
+  },
+  {
+   "headline": "Dennis Wilson",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Brian_Wilson",
+    "https://en.wikipedia.org/wiki/Dennis_Wilson",
+    "https://en.wikipedia.org/wiki/Carl_Wilson"
+   ],
+   "date": "2026-12-01"
   }
  ]
 }
