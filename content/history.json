@@ -542,7 +542,8 @@
   "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration... #shorts",
   "Dennis Wilson #shorts",
   "Las Vegas businessman sentenced to 12 years for $24 million... #shorts",
-  "On the Beach Group H2 Earnings Call Highlights #shorts"
+  "On the Beach Group H2 Earnings Call Highlights #shorts",
+  "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1086,7 +1087,8 @@
   "Stay till the end for the part people missed.",
   "This is blowing up right now.",
   "Everyone is talking about this today.",
-  "Stay till the end for the part people missed."
+  "Stay till the end for the part people missed.",
+  "This changed in the last few hours."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4263,7 +4265,12 @@
   "If you only remember one thing from the feed today, let it be this particular story right here.",
   "On the Beach Group H2 Earnings Call Highlights &nbsp;&nbsp; Yahoo Finance",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
-  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact",
+  "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact &nbsp;&nbsp; NASA Science (.gov) What Happened After NASA Slammed a Spacecraft Into an Asteroid?",
+  "&nbsp;&nbsp; The New York Times New images reveal stadium-size crater left by humanity’s first planetary defense test &nbsp;&nbsp; CNN In 2022, NASA Intentionally Slammed",
+  "Here is why it is getting so much attention.",
+  "&nbsp;&nbsp; The New York Times New images reveal stadium-size crater left by humanity’s first planetary defense test &nbsp;&nbsp; CNN In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8897,7 +8904,16 @@
   "px12660738": "2026-12-01",
   "px35682120": "2026-12-01",
   "px38624955": "2026-12-01",
-  "px39227579": "2026-12-01"
+  "px39227579": "2026-12-01",
+  "px29486042": "2026-12-02",
+  "px41335122": "2026-12-02",
+  "px5873172": "2026-12-02",
+  "px36604954": "2026-12-02",
+  "px41380429": "2026-12-02",
+  "px11095529": "2026-12-02",
+  "px35819958": "2026-12-02",
+  "px41203665": "2026-12-02",
+  "px29914900": "2026-12-02"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -8907,7 +8923,7 @@
   "0-4": 12,
   "0-5": 12,
   "0-6": 12,
-  "0-7": 11,
+  "0-7": 12,
   "1-0": 11,
   "1-1": 11,
   "1-2": 11,
@@ -13227,6 +13243,14 @@
    "title": "On the Beach Group H2 Earnings Call Highlights #shorts",
    "hook": "Stay till the end for the part people missed.",
    "date": "2026-12-01",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "8uMoAvoPEto",
+   "title": "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts",
+   "hook": "This changed in the last few hours.",
+   "date": "2026-12-02",
    "views": 0,
    "likes": 0
   }
@@ -18237,6 +18261,16 @@
     "https://en.wikipedia.org/wiki/The_Beach_Boys"
    ],
    "date": "2026-12-01"
+  },
+  {
+   "headline": "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0hsYWxNX0c2UFVKeVM0N2Z2eEpCNWpUQnBHS19RVUtWbGdFRW1UejJpSVFKYy1lSGF4VEpGbTMzcm5MSXNqcEVOaUo1RWdqT3BpSUk0TThfNk1BQUNqb1M5UTJYNXVjQzJfVTFMeGhNbzJnM1JqZ0QwUTZ1RGlheThybzRtZG1QWlppQTJ5SzhRQlcta3NWX18wZ25vUUJOZDZrbmJMQks?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDNBcXVJN2VKOU1OV0FoeFJlQTgtNE9tX2hxNjhpZnJHX0lUektRcVhQaEpWYVRQcl9EbTRFTGpranpaczZCN2JTWmt4Q3NMMVhFaXJ6bFJreElaVzNMbUpYN193UW9xM2I4QnI5eTZPcjBtNmc3cjlMWVJKQnU1RTJGcWg5c0FQZnJzWmJKRVE5ZWM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVHFjYmZRS1F0WjV2aWw3c1h3WFJNWEdQV3RUbDdZYzhDRkwwTEZ1QVBwSURkbUVJQUJjNm9mZlJCYWZFWjhJY3NzUWpob3B5MDhoOGVoRUgtM3hISi1nS3ZuQXNfWDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVHFjYmZRS1F0WjV2aWw3c1h3WFJNWEdQV3RUbDdZYzhDRkwwTEZ1QVBwSURkbUVJQUJjNm9mZlJCYWZFWjhJY3NzUWpob3B5MDhoOGVoRUgtM3hISi1nS3ZuQXNfWDQ?oc=5"
+   ],
+   "date": "2026-12-02"
   }
  ]
 }
