@@ -543,7 +543,8 @@
   "Dennis Wilson #shorts",
   "Las Vegas businessman sentenced to 12 years for $24 million... #shorts",
   "On the Beach Group H2 Earnings Call Highlights #shorts",
-  "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts"
+  "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts",
+  "Florida rocket launch to send image satellites up for national... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1088,7 +1089,8 @@
   "This is blowing up right now.",
   "Everyone is talking about this today.",
   "Stay till the end for the part people missed.",
-  "This changed in the last few hours."
+  "This changed in the last few hours.",
+  "You will want to hear this one."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4270,7 +4272,15 @@
   "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact &nbsp;&nbsp; NASA Science (.gov) What Happened After NASA Slammed a Spacecraft Into an Asteroid?",
   "&nbsp;&nbsp; The New York Times New images reveal stadium-size crater left by humanity’s first planetary defense test &nbsp;&nbsp; CNN In 2022, NASA Intentionally Slammed",
   "Here is why it is getting so much attention.",
-  "&nbsp;&nbsp; The New York Times New images reveal stadium-size crater left by humanity’s first planetary defense test &nbsp;&nbsp; CNN In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid."
+  "&nbsp;&nbsp; The New York Times New images reveal stadium-size crater left by humanity’s first planetary defense test &nbsp;&nbsp; CNN In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid.",
+  "Florida rocket launch to send image satellites up for national security",
+  "It is spreading fast across feeds and group chats.",
+  "We are watching how this develops through the day.",
+  "That is the headline people are reacting to right now.",
+  "Florida rocket launch to send image satellites up for national security &nbsp;&nbsp; Florida Today",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8913,7 +8923,16 @@
   "px11095529": "2026-12-02",
   "px35819958": "2026-12-02",
   "px41203665": "2026-12-02",
-  "px29914900": "2026-12-02"
+  "px29914900": "2026-12-02",
+  "px40847203": "2026-12-02",
+  "px16284238": "2026-12-02",
+  "px39402632": "2026-12-02",
+  "px37461919": "2026-12-02",
+  "px28206653": "2026-12-02",
+  "px7950038": "2026-12-02",
+  "px34894290": "2026-12-02",
+  "px34893316": "2026-12-02",
+  "px39425771": "2026-12-02"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -8924,7 +8943,7 @@
   "0-5": 12,
   "0-6": 12,
   "0-7": 12,
-  "1-0": 11,
+  "1-0": 12,
   "1-1": 11,
   "1-2": 11,
   "1-3": 11,
@@ -13250,6 +13269,14 @@
    "video_id": "8uMoAvoPEto",
    "title": "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts",
    "hook": "This changed in the last few hours.",
+   "date": "2026-12-02",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "fnwYg8AczuE",
+   "title": "Florida rocket launch to send image satellites up for national... #shorts",
+   "hook": "You will want to hear this one.",
    "date": "2026-12-02",
    "views": 0,
    "likes": 0
@@ -18269,6 +18296,16 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDNBcXVJN2VKOU1OV0FoeFJlQTgtNE9tX2hxNjhpZnJHX0lUektRcVhQaEpWYVRQcl9EbTRFTGpranpaczZCN2JTWmt4Q3NMMVhFaXJ6bFJreElaVzNMbUpYN193UW9xM2I4QnI5eTZPcjBtNmc3cjlMWVJKQnU1RTJGcWg5c0FQZnJzWmJKRVE5ZWM?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVHFjYmZRS1F0WjV2aWw3c1h3WFJNWEdQV3RUbDdZYzhDRkwwTEZ1QVBwSURkbUVJQUJjNm9mZlJCYWZFWjhJY3NzUWpob3B5MDhoOGVoRUgtM3hISi1nS3ZuQXNfWDQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVHFjYmZRS1F0WjV2aWw3c1h3WFJNWEdQV3RUbDdZYzhDRkwwTEZ1QVBwSURkbUVJQUJjNm9mZlJCYWZFWjhJY3NzUWpob3B5MDhoOGVoRUgtM3hISi1nS3ZuQXNfWDQ?oc=5"
+   ],
+   "date": "2026-12-02"
+  },
+  {
+   "headline": "Florida rocket launch to send image satellites up for national security",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY0YwYlpPeGRjVWh3R0QxX1E4cnlTV3p3Y0lxUFRXeFl5bUhrWWw4SGkxVl9kT3k5VXU5NzBzT0VISWo4VEdWcnZNQ1RMLXF3QWZRRjV5ZktkVzMxcXY2TTltc1c3QWhHSDZkdUVhYnZqeXZmd244ZXFhdUlHZWYtM05qYlBpTUR0QlpVSzdod2lxa3E5cjVyemRuTFpWUUl6dUw5TmhrUHZGZG5PcDFaS242NlFZS21odHlBQl90bGlFbkZMTXlRLXFvdnMwcldxaFl1eE9iODhLOVU?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0tJRWU0a1MtbVNVUlVwdUxLdVN4NENSR0ZiR21EdnMwM0JSTG5Fd0NrYUV2cDZmTGRjWUpYbVlGRUxoNnpFbXVmOF92Y1hCd3JHM3hXVm5aTl9oTTExVFlNVWpnWGF2VV84V29pVFlQRm5OYmRCcVVyWGt6VlZPeWVXTzM3UXdxcThOQXotWFdpZi1uT1Jz?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2k2TFd5LW5jT1hTRFpoOUFaYmxXeVowX2Y0RkhYcG9iLV9GbnRMU3d4cm1XZUs3ZTYzOC0yQnRZM0VqUk8tMkZzYXFUSldyNWxVVTFyQk9SZ0pEMmstUEtXZE8xNWY0dHlIZnZlZTF6aThQSnlUT1RoNnZMN0ZsWEVHOXd1Sk5KRTZaUHRSVnFTS3BEbG9kQ1dIemVKckZ3WkJsUWJRTXVISER2ZnM2NldpWXVzc3FaNHVjQ0ZrdlY?oc=5",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNkE2RmMtSllvbjY5VTZ4WUpMRmhic0RiMzNlcmpCM1FJXzdGbnF4WEhLazVGZGJEWXgyR2QwUUZ6eGJfWmpaTjAxT0hndDZLYm13dnlOWWFCbk0xOVNoZktkTVZaZEtSbXNmMGlUUGNKUE9VS1RrcWpVSEhlb2V0dkdmMUtzSlo3SUg5LVVWRHlHWGJEZF9nRmFpb0gyQ2pFS3poWXJUODdDOXU0dVoyajVuSDNWcmFKUXVMTXRIY3pub2NLdG00eUhVSER4SFNkdVNkQjhoX2M0Sm80eG9QdUF3dzlzVDJjTTVseVhPQkpPUEF1SGZkOUpWMVhRVGhIZWJnWlJZM0Jpdw?oc=5"
    ],
    "date": "2026-12-02"
   }
