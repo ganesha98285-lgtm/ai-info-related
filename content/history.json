@@ -546,7 +546,9 @@
   "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After... #shorts",
   "Florida rocket launch to send image satellites up for national... #shorts",
   "Victoria's Secret to shut down Adore Me plus-size brand after... #shorts",
-  "Michael Caine filmography #shorts"
+  "Michael Caine filmography #shorts",
+  "El Nino 2026: NASA satellite data records Kelvin waves lifting... #shorts",
+  "Avalanche at Red Wings projected lineups #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1094,7 +1096,9 @@
   "This changed in the last few hours.",
   "You will want to hear this one.",
   "Everyone is talking about this today.",
-  "You will want to hear this one."
+  "You will want to hear this one.",
+  "Everyone is talking about this today.",
+  "This changed in the last few hours."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4295,7 +4299,19 @@
   "He received numerous awards, including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, a People's Choice Award, a Satellite Award and a Screen Actors Gui",
   "Michael Caine filmography",
   "He received numerous awards, including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, a People's Choice Award, a Satellite Award and a Screen Actors Guild Award.",
-  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported."
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline",
+  "El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline &nbsp;&nbsp; ABC7 Los Angeles NASA data shows Kelvin waves r",
+  "That is the headline people are reacting to right now.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline &nbsp;&nbsp; ABC7 Los Angeles NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘",
+  "Avalanche at Red Wings projected lineups",
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "It is spreading fast across feeds and group chats.",
+  "Save this one so you can come back to it when the next update lands.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -8963,7 +8979,27 @@
   "px39804490": "2026-12-03",
   "px35669369": "2026-12-03",
   "px8086298": "2026-12-03",
-  "px39804546": "2026-12-03"
+  "px39804546": "2026-12-03",
+  "px36593040": "2026-12-03",
+  "px9460282": "2026-12-03",
+  "px20218505": "2026-12-03",
+  "px41366564": "2026-12-03",
+  "px29889428": "2026-12-03",
+  "px35113406": "2026-12-03",
+  "px4604126": "2026-12-03",
+  "px33163264": "2026-12-03",
+  "px41384497": "2026-12-03",
+  "px29150213": "2026-12-03",
+  "px27863290": "2026-12-03",
+  "px18279555": "2026-12-03",
+  "px39581392": "2026-12-03",
+  "px28451721": "2026-12-03",
+  "px30424746": "2026-12-03",
+  "px35661240": "2026-12-03",
+  "px30067489": "2026-12-03",
+  "px39421372": "2026-12-03",
+  "px17060700": "2026-12-03",
+  "px36296347": "2026-12-03"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -8977,8 +9013,8 @@
   "1-0": 12,
   "1-1": 12,
   "1-2": 12,
-  "1-3": 11,
-  "1-4": 11,
+  "1-3": 12,
+  "1-4": 12,
   "1-5": 11,
   "1-6": 11,
   "1-7": 11,
@@ -13324,6 +13360,22 @@
    "video_id": "uUd1jcdsMSs",
    "title": "Michael Caine filmography #shorts",
    "hook": "You will want to hear this one.",
+   "date": "2026-12-03",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "HEe2EBEc9Wc",
+   "title": "El Nino 2026: NASA satellite data records Kelvin waves lifting... #shorts",
+   "hook": "Everyone is talking about this today.",
+   "date": "2026-12-03",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "e-U_BpK0UfU",
+   "title": "Avalanche at Red Wings projected lineups #shorts",
+   "hook": "This changed in the last few hours.",
    "date": "2026-12-03",
    "views": 0,
    "likes": 0
@@ -18371,6 +18423,24 @@
     "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
     "https://en.wikipedia.org/wiki/Shakira_Caine",
     "https://en.wikipedia.org/wiki/Stanley_Caine"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFFsUWJUV3lFQkZEUW9FMHJhMWtIc3BKQWQzSTM4RDJOYVRJR1pleU4weFhYZUJFcUtLSXBlaHpLX2JSSzNrb2JuMW9IeDE0UzFsTkN5Ql9iekVWTnQ5RjEwd3YwckJ3UXFzTjVCZWRZNmRMUjQ3UnRod2c1MW9hQmFmajJZV0Rsem9sRVoyTFp2WTZfUU5vSkZBT1p3OFMtYUpDaGdOVHR4NnNfU0QzZFEyT3B1RjFzMnRPdGt1bVV1SURfa0JWMVRhcHVuTlJQN1ltRDhTONIB3AFBVV95cUxNWTVJOFlYWkZiLTlveG1fcHZ2SnZ3TU1pT0RObVJtbFVhTUZ5dGdRSklVU1U2QVdmTkxZaFBvM3l0YkY4anhNUXZNRHhUR1JUYi1vMVNPSUd4d0ZTWFhOOEJEV01hcWNGUEtpZ2tLcnA4b0UwVTF6Y3NTelZZek16Tk9rZEplQWl2T1JwZ1NnSkxpelVFS2d5QTloN1oxQmZKSWtLRGhOTzJYT28xc2FEWFdadnVjTF9PeWtpYmVqZUJXeHZITUlzOG8xUTJ3RjFjNUNNM1VSYzJsdk5C?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXJ5ei1iVEtjV0JINWJfNDdoaTNlU18teWZPOXNscVpVN3NhQUV2V0hZNXJHX2tpcGJpTGhjcEJjbm9Hb2lHUTA0MVREX1hDMjExZ2U0RS1leHFiTXQ1b3R3UXNNQ2t4RnlBdmhfbWVkTDJnQlluM3ZENG5FQ2x3b2V6X3ZPSTFrQ1FaZzZYcHdLbGhUNGpmM0J1aXFONDVsSzVOb0RvZUZ6bGF5SEYtV2RhSVpfaFQ3?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOZTZzQTRySFZPMmhJVHQ4UXVqNmV3MFJ3cmEwem9YaEZqcnF3c1pRVm84QUJSS3l4VmxkWE9PaWVHZkFTbVFCY0VMQ2pZbjAxaW9Qd2laNW9HUUZFRGhXTElpTU5hckJVVk5OU2lzakNvMFRRcEVNWXFuaTBSZHRHTVZ2NnRwQm5EZTFzYVRiQnR2ZXhDUHpoZnQybEJaR0hfTERxVlhoMlExZWUzSk90ODRySFlNTEdIV29MZE5mYkRydEFtc09sdTdrUDhzd0pmZnAtTFlxS3pQN3pwRlUzTlcwQkFFejVCR2VENXlDT3VBUFdJNHRucGRhcmVhTmlURVZBWVNoRUtweFBpbGJnTm54RW8tMUJpeWc0bFpXMmVuQzlyNDgxNlo2LXoxLVB3cEo5c1k2ODhlbnhyb3dPX1dhZFZmYzhz0gHOAkFVX3lxTE5ETXBTa0JqUVlMbkhIWlVXSnU3WTIza1F6YkJMR0loMGJJUFRlTVRDcFRMY2NTbTB6TDlub05iMG1QcXM3YVF0cWZWWjRMMmpTWmxIN1BkY0VuQ1cwVHJsS2F6cmJjYnZjNHRUdXNfVXZTS0daVlVVYkxBajlYYXZkc2tZYUtGTjR3NGRKeHU4LVg5eko5bjI2N3EyT2Q1eGRPU0h1WVNmYXJwWTJnSnV1Qmh5SEJDLU82Y3VKWWRGWW1RQ1F1VjZUOXlNQ0hOYUdONTBHZEd4QmFOQW1FVlpURXAzU1ROVkd4ZkZhT05WMU1Qby1hNlhmcnNCMGNJNmVKVWUycUZQeXZZLUZGejZpenkwV0Mtb0phNnFBUEVIcFhXdVJwN211c1NDeHI2NUpjbXhndmZNcTZ0cXRxVmh4YWVYS3lOQkI2eGlMTUE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMkE0Wm9sQzYtMDg1SWd1dHBJaTBWaEc1aTJpMF9PQnNKSnluN2Z5b2Y3WnpUY2RvSWFJa0REOXN2VmhKcWpfMlZKaWU5SEJSb0d2QWIwVF9CaUtkSE5DUmdHUmpKd1B4ZnZfMENtemxDX2JaWmUwVWxsMlhLNjDSAYQBQVVfeXFMUHVIWjI3a2tZRzB1TS1xaF9PRkQzLU9ibUVGNmQ4MHVmQWI0b3NBaDB5WHdZY25oVi1MQnV3cGM1Y3lRR1dhRkQzYWdQek9vaTkwZ0dzRkdOWVd6Tmo2Y2d4X2NfenZtTVFrSUFLbW5Ud3lPdExQZDlxQlhTRXNiVDBuNTJt?oc=5"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Avalanche at Red Wings projected lineups",
+   "urls": [
+    "https://www.nhl.com/news/colorado-avalanche-detroit-red-wings-game-preview-december-3-2026",
+    "https://www.nhl.com/news/san-jose-sharks-new-york-rangers-game-preview-december-3-2026"
    ],
    "date": "2026-12-03"
   }
