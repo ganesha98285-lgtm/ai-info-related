@@ -558,7 +558,9 @@
   "Bollywood actor Madhuri Dixit's younger son, Ryan Nene,... #shorts",
   "Launch preview: SpaceX Falcon 9 rocket to launch Canadian... #shorts",
   "The Stock Market Is Doing Something for Only the 8th Time in... #shorts",
-  "He's been laid off 6 times, including twice by Microsoft. Now... #shorts"
+  "He's been laid off 6 times, including twice by Microsoft. Now... #shorts",
+  "Even Elon Musk Can’t Beat the Market: Inside the Collapsed... #shorts",
+  "AI rollup startup Aries Global lands $500M in nondilutive... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1118,7 +1120,9 @@
   "Everyone is talking about this today.",
   "This just moved the whole market.",
   "You will want to hear this one.",
-  "This is the story everyone is sharing."
+  "This is the story everyone is sharing.",
+  "Nobody saw this coming today.",
+  "Everyone is talking about this today."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4384,7 +4388,21 @@
   "Save this one so you can come back to it when the next update lands.",
   "This is the part most people scrolled past.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
-  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
+  "That is the headline people are reacting to right now.",
+  "Here is why it is getting so much attention.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger &nbsp;&nbsp; Barron's",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+  "AI employee startup Viktor bags $100M in fresh funding &nbsp;&nbsp; SiliconANGLE",
+  "That is the short version, and the full reporting is linked in the description under this video.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Details like these get quoted out of context all the time, so the original sources are linked below."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9162,7 +9180,23 @@
   "px8363207": "2026-12-08",
   "px37994833": "2026-12-08",
   "px34584832": "2026-12-08",
-  "px36362239": "2026-12-08"
+  "px36362239": "2026-12-08",
+  "px36184749": "2026-12-08",
+  "px13858105": "2026-12-08",
+  "px11629980": "2026-12-08",
+  "px4903221": "2026-12-08",
+  "px35614706": "2026-12-08",
+  "px29569385": "2026-12-08",
+  "px5985202": "2026-12-08",
+  "px34543953": "2026-12-08",
+  "px39191733": "2026-12-08",
+  "px36301774": "2026-12-08",
+  "px36629173": "2026-12-08",
+  "px27001658": "2026-12-08",
+  "px30801173": "2026-12-08",
+  "px34215370": "2026-12-08",
+  "px8490654": "2026-12-08",
+  "px35066823": "2026-12-08"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -9188,8 +9222,8 @@
   "2-4": 12,
   "2-5": 12,
   "2-6": 12,
-  "2-7": 11,
-  "3-0": 11,
+  "2-7": 12,
+  "3-0": 12,
   "3-1": 11,
   "3-2": 11,
   "3-3": 11,
@@ -13619,6 +13653,22 @@
    "video_id": "L3beh_xmmXc",
    "title": "He's been laid off 6 times, including twice by Microsoft. Now... #shorts",
    "hook": "This is the story everyone is sharing.",
+   "date": "2026-12-08",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "MpadZRTNbkk",
+   "title": "Even Elon Musk Can’t Beat the Market: Inside the Collapsed... #shorts",
+   "hook": "Nobody saw this coming today.",
+   "date": "2026-12-08",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "vX7MAD98EQ4",
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive... #shorts",
+   "hook": "Everyone is talking about this today.",
    "date": "2026-12-08",
    "views": 0,
    "likes": 0
@@ -18780,6 +18830,23 @@
     "https://bleacherreport.com/articles/25541925-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-13-snf",
     "https://calfroping.com/2026-nfr-calf-roping-results/",
     "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "headline": "Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
+   "urls": [
+    "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmktU2VRQXNRNllHdXg5TVltVDJLakx1MHN5bnpheFpyMXRqUGV3R2FtQ2xvSi1FTWxROWd6OEVFX09xYjhuVDkzMWh5eU5sYk5nN1JCSUxOcHhUekdjdXRKV0oyUTJObEtXanBKc0lXZnd5a1hwd3hMQ2hlcnk3VzRSYw?oc=5"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "headline": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjRkMHBldWpHYTF6eVF6T05uamozNkV3Q1JNU0FuWC1VenlaUWZkVmE2SWxsMS0yWDUwM1U3d3U5NDVLODFrM0RlclJ4ckZhdWxSYTFmMzc4SW1uTzhWQjBVa0otMUV6a3E5bFBIakdwaGVSVk9vOWQ2VUVaZW5UUUJPandXSU9RdmVLbmlyMWZiLUw1?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmczVFRVMEJBYzN1SURBV2RtMlp1WVRVbFl6ZVdNQUFHM1YwRVlCSHJmSEozdTJRUTc2TzVVUFROU0RBZFFhYVpBcWtPdmRfcjZtamhTVFd3VjAwSU9HWHY2ZkZrQ0FqSF9TR0hsRUUyQ2o2TC1wcnE0YmdpQ3NuNnVSeXZlVE9ncVc3RHBDdG8wN3cwWk1jQ2QyUTM?oc=5"
    ],
    "date": "2026-12-08"
   }
