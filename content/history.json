@@ -557,7 +557,8 @@
   "Warren Buffett was buried in a small ceremony, his son tells... #shorts",
   "Bollywood actor Madhuri Dixit's younger son, Ryan Nene,... #shorts",
   "Launch preview: SpaceX Falcon 9 rocket to launch Canadian... #shorts",
-  "The Stock Market Is Doing Something for Only the 8th Time in... #shorts"
+  "The Stock Market Is Doing Something for Only the 8th Time in... #shorts",
+  "He's been laid off 6 times, including twice by Microsoft. Now... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1116,7 +1117,8 @@
   "You will want to hear this one.",
   "Everyone is talking about this today.",
   "This just moved the whole market.",
-  "You will want to hear this one."
+  "You will want to hear this one.",
+  "This is the story everyone is sharing."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4376,7 +4378,13 @@
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "This is the part most people scrolled past.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
-  "If you only remember one thing from the feed today, let it be this particular story right here."
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings.",
+  "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others &nbsp;&nbsp; Yahoo Tech",
+  "Save this one so you can come back to it when the next update lands.",
+  "This is the part most people scrolled past.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9144,7 +9152,17 @@
   "px8967910": "2026-12-07",
   "px41167058": "2026-12-07",
   "px5386279": "2026-12-07",
-  "px33787106": "2026-12-07"
+  "px33787106": "2026-12-07",
+  "px8345024": "2026-12-08",
+  "px6799744": "2026-12-08",
+  "px5716228": "2026-12-08",
+  "px18684572": "2026-12-08",
+  "px7277603": "2026-12-08",
+  "px36954841": "2026-12-08",
+  "px8363207": "2026-12-08",
+  "px37994833": "2026-12-08",
+  "px34584832": "2026-12-08",
+  "px36362239": "2026-12-08"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -9169,7 +9187,7 @@
   "2-3": 12,
   "2-4": 12,
   "2-5": 12,
-  "2-6": 11,
+  "2-6": 12,
   "2-7": 11,
   "3-0": 11,
   "3-1": 11,
@@ -13594,6 +13612,14 @@
    "title": "The Stock Market Is Doing Something for Only the 8th Time in... #shorts",
    "hook": "You will want to hear this one.",
    "date": "2026-12-07",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "L3beh_xmmXc",
+   "title": "He's been laid off 6 times, including twice by Microsoft. Now... #shorts",
+   "hook": "This is the story everyone is sharing.",
+   "date": "2026-12-08",
    "views": 0,
    "likes": 0
   }
@@ -18746,6 +18772,16 @@
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5"
    ],
    "date": "2026-12-07"
+  },
+  {
+   "headline": "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings.",
+   "urls": [
+    "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+    "https://bleacherreport.com/articles/25541925-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-13-snf",
+    "https://calfroping.com/2026-nfr-calf-roping-results/",
+    "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
+   ],
+   "date": "2026-12-08"
   }
  ]
 }
