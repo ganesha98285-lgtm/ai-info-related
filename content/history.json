@@ -560,7 +560,8 @@
   "The Stock Market Is Doing Something for Only the 8th Time in... #shorts",
   "He's been laid off 6 times, including twice by Microsoft. Now... #shorts",
   "Even Elon Musk Can’t Beat the Market: Inside the Collapsed... #shorts",
-  "AI rollup startup Aries Global lands $500M in nondilutive... #shorts"
+  "AI rollup startup Aries Global lands $500M in nondilutive... #shorts",
+  "Fed interest rate hike anticipated with inflation remaining... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1122,7 +1123,8 @@
   "You will want to hear this one.",
   "This is the story everyone is sharing.",
   "Nobody saw this coming today.",
-  "Everyone is talking about this today."
+  "Everyone is talking about this today.",
+  "This changed in the last few hours."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4402,7 +4404,11 @@
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
   "If you only remember one thing from the feed today, let it be this particular story right here.",
-  "Details like these get quoted out of context all the time, so the original sources are linked below."
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+  "Fed interest rate hike anticipated with inflation remaining stubbornly persistent &nbsp;&nbsp; AP News Jim Cramer says higher interest rates won’t fix America’s inflation",
+  "Here’s why &nbsp;&nbsp; CNBC The Federal Reserve is poised to hike interest rates for the second time this year &nbsp;&nbsp; NBC News The Fed Is Set to Raise Rates.",
+  "The Bigger Question Is by How Much More."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9196,7 +9202,14 @@
   "px30801173": "2026-12-08",
   "px34215370": "2026-12-08",
   "px8490654": "2026-12-08",
-  "px35066823": "2026-12-08"
+  "px35066823": "2026-12-08",
+  "px12628562": "2026-12-09",
+  "px6952627": "2026-12-09",
+  "px40287795": "2026-12-09",
+  "px27730871": "2026-12-09",
+  "px15283162": "2026-12-09",
+  "px41168126": "2026-12-09",
+  "px26200860": "2026-12-09"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -9224,7 +9237,7 @@
   "2-6": 12,
   "2-7": 12,
   "3-0": 12,
-  "3-1": 11,
+  "3-1": 12,
   "3-2": 11,
   "3-3": 11,
   "3-4": 11,
@@ -13670,6 +13683,14 @@
    "title": "AI rollup startup Aries Global lands $500M in nondilutive... #shorts",
    "hook": "Everyone is talking about this today.",
    "date": "2026-12-08",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "sWECtdIfjOw",
+   "title": "Fed interest rate hike anticipated with inflation remaining... #shorts",
+   "hook": "This changed in the last few hours.",
+   "date": "2026-12-09",
    "views": 0,
    "likes": 0
   }
@@ -18849,6 +18870,14 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmczVFRVMEJBYzN1SURBV2RtMlp1WVRVbFl6ZVdNQUFHM1YwRVlCSHJmSEozdTJRUTc2TzVVUFROU0RBZFFhYVpBcWtPdmRfcjZtamhTVFd3VjAwSU9HWHY2ZkZrQ0FqSF9TR0hsRUUyQ2o2TC1wcnE0YmdpQ3NuNnVSeXZlVE9ncVc3RHBDdG8wN3cwWk1jQ2QyUTM?oc=5"
    ],
    "date": "2026-12-08"
+  },
+  {
+   "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWThTc3Zrd2ZKV1ZaWFRaODlMM3VoS3lzRk1oX2d2SmpzaDRxTl93M3FZNElvUGxpblRZR0xlSUpTR3ptdE9aanEtOWl1a2M2Wm10LVAyajZuQlFLMkZXcEZGSU1KT2tIajdHZWkyYU4tUVdaWFhCMHpZaENKMC0wZ3RqcjdhSDdfNTlaXzctMU5pQk1NWWc?oc=5"
+   ],
+   "date": "2026-12-09"
   }
  ]
 }
