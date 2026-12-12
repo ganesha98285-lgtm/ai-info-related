@@ -567,7 +567,8 @@
   "Nvidia files delayed 10-Q revealing 'multiple securities... #shorts",
   "AI drug discovery startup Valkai hits $1.5B valuation after... #shorts",
   "Colin Farrell To Headline ‘We Begin At The End’ Drama Series... #shorts",
-  "New NASA mission finds mysterious structure moving at the edge... #shorts"
+  "New NASA mission finds mysterious structure moving at the edge... #shorts",
+  "Australia v New Zealand: first men’s cricket Test, day four – live #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1136,7 +1137,8 @@
   "Here is what just happened.",
   "Nobody saw this coming today.",
   "This is the story everyone is sharing.",
-  "Nobody saw this coming today."
+  "Nobody saw this coming today.",
+  "This just moved the whole market."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4456,7 +4458,12 @@
   "New NASA mission finds mysterious structure moving at the edge of the solar system &nbsp;&nbsp; Live Science NASA’s IMAP Reveals New Structures at Solar System’s Edge &nb",
   "If you only remember one thing from the feed today, let it be this particular story right here.",
   "Save this one so you can come back to it when the next update lands.",
-  "New NASA mission finds mysterious structure moving at the edge of the solar system &nbsp;&nbsp; Live Science NASA’s IMAP Reveals New Structures at Solar System’s Edge &nbsp;&nbsp; NASA Science (.gov) NASA's IMAP Finds Ne"
+  "New NASA mission finds mysterious structure moving at the edge of the solar system &nbsp;&nbsp; Live Science NASA’s IMAP Reveals New Structures at Solar System’s Edge &nbsp;&nbsp; NASA Science (.gov) NASA's IMAP Finds Ne",
+  "Australia v New Zealand: first men’s cricket Test, day four – live",
+  "We may have spotted the first exomoons &nbsp;&nbsp; Ars Technica The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system &",
+  "We cover this beat every single day, which means you will see the follow up here first.",
+  "Here is why it is getting so much attention.",
+  "We may have spotted the first exomoons &nbsp;&nbsp; Ars Technica The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system &nbsp;&nbsp; Space In a star nursery close to Earth"
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9315,7 +9322,14 @@
   "px8828765": "2026-12-11",
   "px36305691": "2026-12-11",
   "px10047070": "2026-12-11",
-  "px8798426": "2026-12-11"
+  "px8798426": "2026-12-11",
+  "px33623635": "2026-12-12",
+  "px37203101": "2026-12-12",
+  "px37265235": "2026-12-12",
+  "px37203191": "2026-12-12",
+  "px37701903": "2026-12-12",
+  "px32480906": "2026-12-12",
+  "px31435344": "2026-12-12"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -9350,7 +9364,7 @@
   "3-5": 12,
   "3-6": 12,
   "3-7": 12,
-  "4-0": 11,
+  "4-0": 12,
   "4-1": 11,
   "4-2": 11,
   "4-3": 11,
@@ -13845,6 +13859,14 @@
    "title": "New NASA mission finds mysterious structure moving at the edge... #shorts",
    "hook": "Nobody saw this coming today.",
    "date": "2026-12-11",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "SJrMEiKxVsM",
+   "title": "Australia v New Zealand: first men’s cricket Test, day four – live #shorts",
+   "hook": "This just moved the whole market.",
+   "date": "2026-12-12",
    "views": 0,
    "likes": 0
   }
@@ -19087,6 +19109,16 @@
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5"
    ],
    "date": "2026-12-11"
+  },
+  {
+   "headline": "Australia v New Zealand: first men’s cricket Test, day four – live",
+   "urls": [
+    "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUVyMjVyNi1ueTlXOHU5TVhERXVqUENVUi1UYXk3YkUzM2hkMm4wNkd2czVJOUlaQ1RJMllfRXh5YlZDR2FHc0stTUFhVk02T0x0QmEyaTloX2JodjJZNDJGZGRiUmlmNnhwcmFaYVdSRG90bGtReEhhaERrdGZOSHdZbkxYZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhtbzF3ZTlWUjR0QkdZdWU5UkUtcEFLYXdVdDlYVHF5QWZSdGk1eE9SWHhGWDdaYS1jUllET3RkN3kxaDN1aVVuWGJKQ3RPX2pfZXRxQWxOVjBGSjBYdEswemlkWWJaTVd1Z0R3VXg1VWhoU3dVU0EyRlFfVHlZZjVVU2Rac280aW5XYV9rZ2ZyaV9zeTNRTFFtVU1XZEl0T0diWENLc1pSalgzTzREbU13?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3dTNV9vZmxMQ3FaZFdUQnhMUHFwSV85eDlRVnpzWnJzTG4xX2FZbXdzRm5RLVJPVkNqUXlrRUlLRHIxd2FRcGN3SnpUSEtmZ19ETG1ZeWxYcmx4RndmV0ZMZGRGWnF0NUJwbVZ0RHlGYkNSekdRcFR2MUdoYzJZbEQ3cGpobXF2UWUzN0tZdVdzTzB5emc?oc=5"
+   ],
+   "date": "2026-12-12"
   }
  ]
 }
