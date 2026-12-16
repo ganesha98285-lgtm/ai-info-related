@@ -581,7 +581,9 @@
   "Madrid’s Zinco raises €23.28 million in Series A funding to... #shorts",
   "Kim Jong-hyun confirms relationship with Lee Hyun-joo after 4... #shorts",
   "SpaceX fires up Super Heavy, welcomes different Starship... #shorts",
-  "En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora... #shorts"
+  "En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora... #shorts",
+  "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’... #shorts",
+  "AI Startup Claims Hundreds of Scientific Papers Used 'Random'... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1164,7 +1166,9 @@
   "This is blowing up right now.",
   "Here is the update you actually need.",
   "Nobody saw this coming today.",
-  "This is the story everyone is sharing."
+  "This is the story everyone is sharing.",
+  "This is blowing up right now.",
+  "This is blowing up right now."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4561,6 +4565,20 @@
   "Details like these get quoted out of context all the time, so the original sources are linked below.",
   "Save this one so you can come back to it when the next update lands.",
   "Here is why it is getting so much attention.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "It is spreading fast across feeds and group chats.",
+  "We cover this beat every single day, which means you will see the follow up here first.",
+  "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd &nbsp;&nbsp; The Washington Post",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "AI Startup Claims Hundreds of Scientific Papers Used 'Random' Number Generators to Produce Data—Including One From a Nobel Prize Winner",
+  "Sleuths sicced AI on a million papers.",
+  "Now, a Nobel laureate’s work is in question &nbsp;&nbsp; STAT See more headlines & perspectives on Google News",
+  "That is the headline people are reacting to right now.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
   "If you only remember one thing from the feed today, let it be this particular story right here."
@@ -9536,7 +9554,23 @@
   "px31280235": "2026-12-15",
   "px8724361": "2026-12-15",
   "px29806330": "2026-12-15",
-  "px8724452": "2026-12-15"
+  "px8724452": "2026-12-15",
+  "px4631935": "2026-12-16",
+  "px40396897": "2026-12-16",
+  "px6636893": "2026-12-16",
+  "px7180705": "2026-12-16",
+  "px7342763": "2026-12-16",
+  "px33284103": "2026-12-16",
+  "px33587168": "2026-12-16",
+  "px7480054": "2026-12-16",
+  "px7247834": "2026-12-16",
+  "px7735907": "2026-12-16",
+  "px7735908": "2026-12-16",
+  "px7735910": "2026-12-16",
+  "px7821618": "2026-12-16",
+  "px6531995": "2026-12-16",
+  "px28913480": "2026-12-16",
+  "px35656332": "2026-12-16"
  },
  "thumb_styles": {
   "0-0": 12,
@@ -9585,8 +9619,8 @@
   "5-3": 12,
   "5-4": 12,
   "5-5": 12,
-  "5-6": 11,
-  "5-7": 11
+  "5-6": 12,
+  "5-7": 12
  },
  "uploads": [
   {
@@ -14178,6 +14212,22 @@
    "title": "En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora... #shorts",
    "hook": "This is the story everyone is sharing.",
    "date": "2026-12-15",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "H649z2-B4Mc",
+   "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’... #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-16",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "9UsKUX2n0po",
+   "title": "AI Startup Claims Hundreds of Scientific Papers Used 'Random'... #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-16",
    "views": 0,
    "likes": 0
   }
@@ -19548,6 +19598,24 @@
     "https://www.latercera.com/el-deportivo/noticia/en-vivo-el-betis-de-manuel-pellegrini-se-enfrenta-al-zamora-por-la-copa-del-rey/"
    ],
    "date": "2026-12-15"
+  },
+  {
+   "headline": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "headline": "AI Startup Claims Hundreds of Scientific Papers Used 'Random' Number Generators to Produce Data—Including One From a Nobel Prize Winner",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUJ5ckNuOVJSZl9oMTV6WldENGdTZFcwMkU4SHg2UGJfd2Y4WXZ0b0RsMXN5TU5ndTZCQ1RRQWtLS1Jzb0xxUTZiYkJLT2RxMWxJZXZjcXRMQ2ZRMEZmMmJuMjhKTlFJcUR4UVB1b1c2aGVseGhpc281SFhhbHpCY1FmU3NkUlpqU3ZKa1QzWkZkbXZWbHRJTjRidDhFdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlRxTFozbTJ5cVl3OXE2V1k1RnA5OEYyNTFmQUhUanBpbDBtZWFRcGpsY0h2ckY5c2UyQms5cjJMUXlqLVB5dVNOUVRiZkJ1YWtqNEJhbFZLdDlHTEdFRUllNUtER1BHOGxFUlhqdF82VjlhRnFxMlN2TnFjNHhubzBmVVhpOWRGTWxyQ3ZrXzJ2UjZBSC1kVFM5Zk52c1dBZGtuY2RXSmxEajJuaXRyNlBpOXlsV3M0ZUVSclpBRks5SkExMXV5bXZaWHYzTEZ1b1R6NmRGVmVxY2JYTTZENjlDelFiNk1ucGZaQVdwZWFMbm9Jem9F?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0VmSXZpRGNDbjFGcXlaVzZBNUpJd2djZXNFU1ZEckZrOW1yQXhqT3YtckVNSEZ1SVkyeWl5aVpkOHp4b09SS2pSeWV2ckRhMHQtWVlOZU02U2tGb0JFbnEyMTFUMVpBQl9tZlQtdHIwRVo4MS1zRXgxU3dWMl9mMVpDSGcxNGRTNDZrQlV2XzZVLXg4QmZjVTl2eEotdG1PZXR5YWxzZndzQjFIOTZzQTY3aWJmNV9rZ1RtT1ZySzZNZ9IBxwFBVV95cUxNaXJoNkN0Wl9sY2ZEaTF5SUJoY3NWQjA4R25FY3RUSV9Ucno2XzlWazE2WUEtQUFBbHkwRjk5ZnBsZTJmcHlfREo4VWxDOWEtMFVMNXd5R1VQTnh5QkdTYjlfZEptYUNaR0N6c09oMWVQemtvV1VxcjlFbnJuOVdKYm1ETFUyVmZTalJDQWtBM3hEOHlkRXdLTUV0RjFhQ19SZEY4bXRESXJYODhGblUxeHhpUkMyLXJpaXJES1NEVjU1cjZpeFlz?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeXRzbmxwVVFVRi1janhvTTVLOHRVdXJhWV9rNWNzakpWUVJJN09pVVNVc3VsdXFBb085eEY4VUQwQk80SkZVMGxOVEt5Q1Q1em5Wd0RZR2xJa1ZoUXVINDhqcXlqWnR6OGczVFBGVVBkMlM3TjVyM1h5NDA4VWFjb3h0dGluY1NldWwza1FlU1NuWF9jdzdDWEJMSnVzLXZxd3NxQUR0TFdCZ3ZnX2dHLTVWYlNHMDhVQW9VUmx3Sm94MkcyaDdBaU01UEFHWnRGM283SkxFSlA4ZFd3?oc=5"
+   ],
+   "date": "2026-12-16"
   }
  ]
 }
