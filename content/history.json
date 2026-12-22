@@ -603,7 +603,9 @@
   "This Year’s Biggest News Stories, From Artificial Intelligence... #shorts",
   "22,080: The Nasdaq Level Where a Correction Becomes a Bear Market #shorts",
   "Timothée Chalamet draws praise from Democrats after his 'SNL'... #shorts",
-  "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts"
+  "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts",
+  "Nvidia CEO Jensen Huang: 'We're going to build one of the... #shorts",
+  "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1208,6 +1210,8 @@
   "You will want to hear this one.",
   "This is blowing up right now.",
   "You will want to hear this one.",
+  "This is blowing up right now.",
+  "Here is the update you actually need.",
   "This is blowing up right now."
  ],
  "ideas": [
@@ -4742,7 +4746,19 @@
   "Here is why it is getting so much attention.",
   "This is the part most people scrolled past.",
   "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time &nbsp;&nbsp; AP News Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry &nbsp",
-  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported."
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+  "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny &nbsp;&nbsp; Reuters Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design",
+  "Here is why it is getting so much attention.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny &nbsp;&nbsp; Reuters Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more &nbsp;&nbsp; CNBC ",
+  "Houston weather: FOX 26 Storm Alert for Tuesday afternoon, rounds of strong rain",
+  "This is the part most people scrolled past.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "We cover this beat every single day, which means you will see the follow up here first.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Details like these get quoted out of context all the time, so the original sources are linked below."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9902,7 +9918,19 @@
   "px28202220": "2026-12-22",
   "px36030412": "2026-12-22",
   "px38453687": "2026-12-22",
-  "px7979980": "2026-12-22"
+  "px7979980": "2026-12-22",
+  "px41502512": "2026-12-22",
+  "px40328186": "2026-12-22",
+  "px39609994": "2026-12-22",
+  "px39204506": "2026-12-22",
+  "px35199990": "2026-12-22",
+  "px40273877": "2026-12-22",
+  "px35199991": "2026-12-22",
+  "px40273876": "2026-12-22",
+  "px40273854": "2026-12-22",
+  "px6220868": "2026-12-22",
+  "px28213822": "2026-12-22",
+  "px5961624": "2026-12-22"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -9925,8 +9953,8 @@
   "2-1": 13,
   "2-2": 13,
   "2-3": 13,
-  "2-4": 12,
-  "2-5": 12,
+  "2-4": 13,
+  "2-5": 13,
   "2-6": 12,
   "2-7": 12,
   "3-0": 12,
@@ -14718,6 +14746,22 @@
   {
    "video_id": "jcRNs46xgtk",
    "title": "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-22",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "TDy67BIh-5g",
+   "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the... #shorts",
+   "hook": "Here is the update you actually need.",
+   "date": "2026-12-22",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "nfwCWQFNCYA",
+   "title": "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts",
    "hook": "This is blowing up right now.",
    "date": "2026-12-22",
    "views": 0,
@@ -20288,6 +20332,24 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZi1reVBMaUVMYmx1VmhlU2l0cjdTMWZlSVlkUHprbE1jMXpwbHlKWkpieS1yN0JxbmlZdXhzd05zYjluaHI2REtVMk80cXVSYnVrb2UtLVEwbTl1WWpobFNZak9XdVNsM1I1Nm9LMnIyWEpKWm52WXltUUszUFdha1JkX2JkMjFEMHhpa0hKSXJYbWZQODVqelI2NTE4Y1h1MFB0em5PYXo5dXk0VUsyZjR2TUN2RjY5RlRJeVBVM253UVJO?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHpMQ254Ylc2UG44MlFTMnh0OXdNZWd2NHNHakpaR2tFWGFRaUdjUWVRMEpHbW1mSk9lTHZ5bTdOV2JJY2tmbUdWeHFrRVpwT3k0T0RPUmRjRzY1TXJqbVhPX0JxWVNLZ0NDUXkzV21makpldnFfTnlKcENyY1hrUVN6OFlBanhsZGs5ejkwcU1CazNLNm9YSzVBX0ZFbS1kbjFXOU53U0J2d2RVS21WOTFyLUU1ZS1mZjhrRFJ1YldWQlNfUUhmUdIBzgFBVV95cUxPOHZULXNHXzllQlBIT0tkM2NIOE5qeUxoT2FNWUQ5eC1Ma0tYRk55aDZvcHlBTXpaQmJITmliWG44WXlrWjRwbDdLX3dSRTRUeEVFU0RnMV9wWlhmNXNiaGxiejhOWHlneW1fZTV3dU5WTXlMUmg1OUNVbzJUQU95M0xGc3pCc2F6SWx4dXlMMzhMSVNjSWo2b3czY3hEOEVISkZhQzg3MkdMTTRGSi1yN0FjaUx1TTg4QjBQd0NnNGVvbVUyXzNuU2w1SFVUdw?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcmowM0ZPQmVCZnRwbk5lY3FHdWhUUVc0WllpUldvRnVIaGNCRC1BR2REbG9qR0xWMGF0UjJSeHFLaFYtOFNQUHkta2d5UEh6SWVhcFpnZUZNVEkyOHNlTklOU0hDN25pR1NlR3JmNHgwb05WcGsxSVdoLTBuNW1YNExKNnp1RUxTLURtVXR1MHdkcXhmdXVBcE1lbkphNXZla3FFSUpVTjg1dGxoVXpCbWlpNVBIM3FN?oc=5"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Unh2M0JVNGJqaktJLVBOakNudk0xY1pseF9MX3pEd2NtaXNlWHpwN0V0RDFIeGpSdzd0eWRKTkd4MUJPb1p4djhPdVFHV0V4b3IxLTN0enllY3ZKRTVsdEpiOEtWSVhxRWg1RTg4eVZNajdCTnFTeg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "headline": "Houston weather: FOX 26 Storm Alert for Tuesday afternoon, rounds of strong rain",
+   "urls": [
+    "https://www.fox26houston.com/weather/houston-weather-tuesday-dec-22-2026",
+    "https://www.kcci.com/article/iowa-weather-snow-outlook-white-christmas-snowstorm-winter-forecast/74751052"
    ],
    "date": "2026-12-22"
   }
