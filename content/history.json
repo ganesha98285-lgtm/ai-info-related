@@ -602,7 +602,8 @@
   "Jensen Huang Gets ‘Credible Framework to Defend’ from Howard... #shorts",
   "This Year’s Biggest News Stories, From Artificial Intelligence... #shorts",
   "22,080: The Nasdaq Level Where a Correction Becomes a Bear Market #shorts",
-  "Timothée Chalamet draws praise from Democrats after his 'SNL'... #shorts"
+  "Timothée Chalamet draws praise from Democrats after his 'SNL'... #shorts",
+  "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1206,7 +1207,8 @@
   "You will want to hear this one.",
   "You will want to hear this one.",
   "This is blowing up right now.",
-  "You will want to hear this one."
+  "You will want to hear this one.",
+  "This is blowing up right now."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4734,7 +4736,13 @@
   "This is the part most people scrolled past.",
   "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails &nbsp;&nbsp; CNBC",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
-  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
+  "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time &nbsp;&nbsp; AP News Live updates: Starship soars in orbit, notching key milestones as",
+  "Here is why it is getting so much attention.",
+  "This is the part most people scrolled past.",
+  "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time &nbsp;&nbsp; AP News Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry &nbsp",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9884,7 +9892,17 @@
   "px8075813": "2026-12-21",
   "px8847368": "2026-12-21",
   "px4669167": "2026-12-21",
-  "px4669184": "2026-12-21"
+  "px4669184": "2026-12-21",
+  "px7580449": "2026-12-22",
+  "px8816948": "2026-12-22",
+  "px8817009": "2026-12-22",
+  "px31576668": "2026-12-22",
+  "px34484089": "2026-12-22",
+  "px10831504": "2026-12-22",
+  "px28202220": "2026-12-22",
+  "px36030412": "2026-12-22",
+  "px38453687": "2026-12-22",
+  "px7979980": "2026-12-22"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -9906,7 +9924,7 @@
   "2-0": 13,
   "2-1": 13,
   "2-2": 13,
-  "2-3": 12,
+  "2-3": 13,
   "2-4": 12,
   "2-5": 12,
   "2-6": 12,
@@ -14694,6 +14712,14 @@
    "title": "Timothée Chalamet draws praise from Democrats after his 'SNL'... #shorts",
    "hook": "You will want to hear this one.",
    "date": "2026-12-21",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "jcRNs46xgtk",
+   "title": "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-22",
    "views": 0,
    "likes": 0
   }
@@ -20254,6 +20280,16 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWdOV1l4cGRlQjEzR0tOcWNRcDFKbjBUMmFVazdFTGNRM2FjOG5RYVQ5RVgwRlBwVjhiSHZkTDNSMWNENW5hY1B5b0hlN0tQd05xM2laaDJDS1VGQk5rWUVLSElsODM4eHZHU2RJMHNSN01RcXZDNXlGYlFUZU5KWFlkeG5EdlYwV2EtaTBoWnTSAZYBQVVfeXFMTTlWMWtRUktJRnpDUlR2NlhlNkxZTXpGUmJQelVCTWZlRjNkci1OU1IwUjhOY0dVZHZjLW1fTktTZ0JCeUZFQmk4RWJWRVMtR19CR2pYSnVZMEt4cWdpbXNoeXh2RUxHa3V3eXB0NGsycDhuUEV3Sk9kdWU3Z1ZvN1ZUcW85OWhwUVM0NzdwNXphVHVHNmhn?oc=5"
    ],
    "date": "2026-12-21"
+  },
+  {
+   "headline": "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZi1reVBMaUVMYmx1VmhlU2l0cjdTMWZlSVlkUHprbE1jMXpwbHlKWkpieS1yN0JxbmlZdXhzd05zYjluaHI2REtVMk80cXVSYnVrb2UtLVEwbTl1WWpobFNZak9XdVNsM1I1Nm9LMnIyWEpKWm52WXltUUszUFdha1JkX2JkMjFEMHhpa0hKSXJYbWZQODVqelI2NTE4Y1h1MFB0em5PYXo5dXk0VUsyZjR2TUN2RjY5RlRJeVBVM253UVJO?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHpMQ254Ylc2UG44MlFTMnh0OXdNZWd2NHNHakpaR2tFWGFRaUdjUWVRMEpHbW1mSk9lTHZ5bTdOV2JJY2tmbUdWeHFrRVpwT3k0T0RPUmRjRzY1TXJqbVhPX0JxWVNLZ0NDUXkzV21makpldnFfTnlKcENyY1hrUVN6OFlBanhsZGs5ejkwcU1CazNLNm9YSzVBX0ZFbS1kbjFXOU53U0J2d2RVS21WOTFyLUU1ZS1mZjhrRFJ1YldWQlNfUUhmUdIBzgFBVV95cUxPOHZULXNHXzllQlBIT0tkM2NIOE5qeUxoT2FNWUQ5eC1Ma0tYRk55aDZvcHlBTXpaQmJITmliWG44WXlrWjRwbDdLX3dSRTRUeEVFU0RnMV9wWlhmNXNiaGxiejhOWHlneW1fZTV3dU5WTXlMUmg1OUNVbzJUQU95M0xGc3pCc2F6SWx4dXlMMzhMSVNjSWo2b3czY3hEOEVISkZhQzg3MkdMTTRGSi1yN0FjaUx1TTg4QjBQd0NnNGVvbVUyXzNuU2w1SFVUdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcmowM0ZPQmVCZnRwbk5lY3FHdWhUUVc0WllpUldvRnVIaGNCRC1BR2REbG9qR0xWMGF0UjJSeHFLaFYtOFNQUHkta2d5UEh6SWVhcFpnZUZNVEkyOHNlTklOU0hDN25pR1NlR3JmNHgwb05WcGsxSVdoLTBuNW1YNExKNnp1RUxTLURtVXR1MHdkcXhmdXVBcE1lbkphNXZla3FFSUpVTjg1dGxoVXpCbWlpNVBIM3FN?oc=5"
+   ],
+   "date": "2026-12-22"
   }
  ]
 }
