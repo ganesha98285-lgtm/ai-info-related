@@ -605,7 +605,9 @@
   "Timothée Chalamet draws praise from Democrats after his 'SNL'... #shorts",
   "SpaceX Starship Flight 16 live updates: Starship Flight 16... #shorts",
   "Nvidia CEO Jensen Huang: 'We're going to build one of the... #shorts",
-  "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts"
+  "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts",
+  "NBA Mailbag: Favorite memories from Christmas Day games? #shorts",
+  "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 &... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1212,7 +1214,9 @@
   "You will want to hear this one.",
   "This is blowing up right now.",
   "Here is the update you actually need.",
-  "This is blowing up right now."
+  "This is blowing up right now.",
+  "This is blowing up right now.",
+  "Stay till the end for the part people missed."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4758,7 +4762,21 @@
   "We cover this beat every single day, which means you will see the follow up here first.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
   "If you only remember one thing from the feed today, let it be this particular story right here.",
-  "Details like these get quoted out of context all the time, so the original sources are linked below."
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "NBA Mailbag: Favorite memories from Christmas Day games?",
+  "That is the headline people are reacting to right now.",
+  "Save this one so you can come back to it when the next update lands.",
+  "It is spreading fast across feeds and group chats.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "That is the short version, and the full reporting is linked in the description under this video.",
+  "Save this one so you can come back to it when the next update lands.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "If you only remember one thing from the feed today, let it be this particular story right here."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9930,7 +9948,23 @@
   "px40273854": "2026-12-22",
   "px6220868": "2026-12-22",
   "px28213822": "2026-12-22",
-  "px5961624": "2026-12-22"
+  "px5961624": "2026-12-22",
+  "px6099570": "2026-12-23",
+  "px41643098": "2026-12-23",
+  "px6032861": "2026-12-23",
+  "px6098628": "2026-12-23",
+  "px6269875": "2026-12-23",
+  "px41559561": "2026-12-23",
+  "px36546412": "2026-12-23",
+  "px41246027": "2026-12-23",
+  "px19733271": "2026-12-23",
+  "px38364811": "2026-12-23",
+  "px8717591": "2026-12-23",
+  "px38365911": "2026-12-23",
+  "px11366325": "2026-12-23",
+  "px40971134": "2026-12-23",
+  "px34583329": "2026-12-23",
+  "px10277807": "2026-12-23"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -9955,8 +9989,8 @@
   "2-3": 13,
   "2-4": 13,
   "2-5": 13,
-  "2-6": 12,
-  "2-7": 12,
+  "2-6": 13,
+  "2-7": 13,
   "3-0": 12,
   "3-1": 12,
   "3-2": 12,
@@ -14764,6 +14798,22 @@
    "title": "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts",
    "hook": "This is blowing up right now.",
    "date": "2026-12-22",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "QvOKAWMl7a0",
+   "title": "NBA Mailbag: Favorite memories from Christmas Day games? #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-23",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "abFhk_yZDIA",
+   "title": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 &... #shorts",
+   "hook": "Stay till the end for the part people missed.",
+   "date": "2026-12-23",
    "views": 0,
    "likes": 0
   }
@@ -20352,6 +20402,20 @@
     "https://www.kcci.com/article/iowa-weather-snow-outlook-white-christmas-snowstorm-winter-forecast/74751052"
    ],
    "date": "2026-12-22"
+  },
+  {
+   "headline": "NBA Mailbag: Favorite memories from Christmas Day games?",
+   "urls": [
+    "https://www.nba.com/news/nba-mailbag-december-22-2026"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "headline": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
+   "urls": [
+    "https://thedirect.com/article/marvel-ant-man-3-guardians-vol-3-threequel-movie"
+   ],
+   "date": "2026-12-23"
   }
  ]
 }
