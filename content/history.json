@@ -607,7 +607,8 @@
   "Nvidia CEO Jensen Huang: 'We're going to build one of the... #shorts",
   "Houston weather: FOX 26 Storm Alert for Tuesday afternoon,... #shorts",
   "NBA Mailbag: Favorite memories from Christmas Day games? #shorts",
-  "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 &... #shorts"
+  "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 &... #shorts",
+  "What's next for Starship? SpaceX's giant rocket is headed to... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1216,7 +1217,8 @@
   "Here is the update you actually need.",
   "This is blowing up right now.",
   "This is blowing up right now.",
-  "Stay till the end for the part people missed."
+  "Stay till the end for the part people missed.",
+  "Nobody saw this coming today."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4776,7 +4778,12 @@
   "That is the short version, and the full reporting is linked in the description under this video.",
   "Save this one so you can come back to it when the next update lands.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
-  "If you only remember one thing from the feed today, let it be this particular story right here."
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+  "SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch &nbsp;&nbsp; Space SpaceX Completes First ‘Double Catch’ of Starship and Super Heav",
+  "We are watching how this develops through the day.",
+  "That is the headline people are reacting to right now.",
+  "SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch &nbsp;&nbsp; Space SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster &nbsp;&nbsp; The New York Times SpaceX s"
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -9964,7 +9971,15 @@
   "px11366325": "2026-12-23",
   "px40971134": "2026-12-23",
   "px34583329": "2026-12-23",
-  "px10277807": "2026-12-23"
+  "px10277807": "2026-12-23",
+  "px39785147": "2026-12-23",
+  "px20270200": "2026-12-23",
+  "px38852108": "2026-12-23",
+  "px35665662": "2026-12-23",
+  "px35124588": "2026-12-23",
+  "px28779406": "2026-12-23",
+  "px41731729": "2026-12-23",
+  "px9465063": "2026-12-23"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -9991,7 +10006,7 @@
   "2-5": 13,
   "2-6": 13,
   "2-7": 13,
-  "3-0": 12,
+  "3-0": 13,
   "3-1": 12,
   "3-2": 12,
   "3-3": 12,
@@ -14813,6 +14828,14 @@
    "video_id": "abFhk_yZDIA",
    "title": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 &... #shorts",
    "hook": "Stay till the end for the part people missed.",
+   "date": "2026-12-23",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "0pYAhR0uc_g",
+   "title": "What's next for Starship? SpaceX's giant rocket is headed to... #shorts",
+   "hook": "Nobody saw this coming today.",
    "date": "2026-12-23",
    "views": 0,
    "likes": 0
@@ -20414,6 +20437,15 @@
    "headline": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
    "urls": [
     "https://thedirect.com/article/marvel-ant-man-3-guardians-vol-3-threequel-movie"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "headline": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CRkxQZ3VCRk9HODVNbk5wMnlyUndET2Q5NGlpTDBiTk9MQ19HbWYyRDRIZHNFdWZnREI0MGIyRkh5cjFWNzR2UDhfQy1oWUdOSUZUUEw3bWY3REYxZl9pcjJNeDQ5YWFjX3ZoWDNFR1BRNUxKVVM4N04yQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVZ5YXZzQVhxTThiYTR5STRucW8xUnhleUNUbi1ub1hGbUw0RDU5OHUtX2F0OTh2WFV6QTJkTnB1MmZZSXVxMkhBT3AtYmpzVHdsd2o4TnFFZHFxTm5pb1BUc3p2aHMxV19GLWQ0SU96RjFzUWdmNDNTTjhIVzhobUpmUkhldWN3STNBeEhPMUNNRGdWdE1yMXRpUk54UlpGMmlCTDZyb3dLdHVGQmxMY2FXWVpPdUxZNUpMNEI3Q1pfdw?oc=5"
    ],
    "date": "2026-12-23"
   }
