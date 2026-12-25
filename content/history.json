@@ -613,7 +613,9 @@
   "Stock market today: Dow, S&P 500 enjoy second straight weekly... #shorts",
   "Delta plane goes off runway at MSP amid snowy conditions, FAA... #shorts",
   "Prediction: A $10,000 Investment in SpaceX Made Now Would Be... #shorts",
-  "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch... #shorts"
+  "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch... #shorts",
+  "Kurt Russell, 75, cuts a stylish figure in snowy Aspen —... #shorts",
+  "Personal life of Clint Eastwood #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1228,7 +1230,9 @@
   "Here is what just happened.",
   "This is the story everyone is sharing.",
   "Nobody saw this coming today.",
-  "Nobody saw this coming today."
+  "Nobody saw this coming today.",
+  "Here is the update you actually need.",
+  "Stay till the end for the part people missed."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4819,7 +4823,21 @@
   "China unveils plans for key 2027 moon missions, including lander’s first flight &nbsp;&nbsp; South China Morning Post China plans uncrewed lunar landing and ascent test i",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
   "That is the headline people are reacting to right now.",
-  "China unveils plans for key 2027 moon missions, including lander’s first flight &nbsp;&nbsp; South China Morning Post China plans uncrewed lunar landing and ascent test in 2027 &nbsp;&nbsp; SpaceNews Long March 10 and Me"
+  "China unveils plans for key 2027 moon missions, including lander’s first flight &nbsp;&nbsp; South China Morning Post China plans uncrewed lunar landing and ascent test in 2027 &nbsp;&nbsp; SpaceNews Long March 10 and Me",
+  "Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn",
+  "Here is why it is getting so much attention.",
+  "Reports are still coming in, so details may change.",
+  "This is the part most people scrolled past.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "Personal life of Clint Eastwood",
+  "was an American actor and filmmaker.",
+  "After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone'",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -10052,7 +10070,26 @@
   "px9617189": "2026-12-25",
   "px8293311": "2026-12-25",
   "px5846648": "2026-12-25",
-  "px9849530": "2026-12-25"
+  "px9849530": "2026-12-25",
+  "px26755590": "2026-12-25",
+  "px4684427": "2026-12-25",
+  "px38731252": "2026-12-25",
+  "px34328149": "2026-12-25",
+  "px34336544": "2026-12-25",
+  "px19856625": "2026-12-25",
+  "px34328145": "2026-12-25",
+  "px34328142": "2026-12-25",
+  "px29216455": "2026-12-25",
+  "px34328190": "2026-12-25",
+  "px34305625": "2026-12-25",
+  "px6575908": "2026-12-25",
+  "px6668847": "2026-12-25",
+  "px8680237": "2026-12-25",
+  "px6668763": "2026-12-25",
+  "px34733109": "2026-12-25",
+  "px8680225": "2026-12-25",
+  "px34732869": "2026-12-25",
+  "px34733107": "2026-12-25"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -10085,8 +10122,8 @@
   "3-3": 13,
   "3-4": 13,
   "3-5": 13,
-  "3-6": 12,
-  "3-7": 12,
+  "3-6": 13,
+  "3-7": 13,
   "4-0": 12,
   "4-1": 12,
   "4-2": 12,
@@ -14949,6 +14986,22 @@
    "video_id": "ciC_H2Klb3o",
    "title": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch... #shorts",
    "hook": "Nobody saw this coming today.",
+   "date": "2026-12-25",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "NClS0ZLUJ4Y",
+   "title": "Kurt Russell, 75, cuts a stylish figure in snowy Aspen —... #shorts",
+   "hook": "Here is the update you actually need.",
+   "date": "2026-12-25",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "6S9KwSOTVzw",
+   "title": "Personal life of Clint Eastwood #shorts",
+   "hook": "Stay till the end for the part people missed.",
    "date": "2026-12-25",
    "views": 0,
    "likes": 0
@@ -20603,6 +20656,24 @@
    "urls": [
     "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXZCMnE4dkxoZHB3SE92aU1HaHFmblFzb0NNa3V1TDdSaDFrOEt5OUlraV8zdWZZQWpyV3hJOTZGTTg1Qkl1dUQ0LTQ2TEE2SldwMFZDSUVzOFIzenJENHpwcENpbTRNUkEzMHlzRHZyNEF4X2UxdHJ0ZW5IY2ZXSW5XT0VPR2JBMy05cFlXUVhuNU0xVGloOGk1MlhWdnVTc2gtV19XZkQ0Y0p0RjJNR2VXQmNUVFgtdjRDZ2FjSEI4Q1ZkbUp0ZtIByAFBVV95cUxPMFJJYUdsSk5melFaMEhLRHQ4blRvLUZ6aWxkXzQwN3hjV3ZMVXNtM25BbjF2cDFMZ3RSWHBSU3NmQkpDSVA3OHh1M1VtRE45TjFKX1ZSQnYtb1VRYXFMT2ZwaHBTc0JyTXhrNmJfRHVZNlVfeHFjQzdvWjVwTDZfdjJhbkZxSkxpV3BsNmFZRW40MDA2MGFwa3h0bnh2NjFsTVZiUUpBdHh6UWFabWpSTnFXcmtXQ0hTZUtNY3FDcTZYYnRuWWxnXw?oc=5"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "headline": "Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn",
+   "urls": [
+    "https://www.yahoo.com/entertainment/celebrity/articles/kurt-russell-75-cuts-stylish-065915961.html",
+    "https://www.homesandgardens.com/celebrity-homes/goldie-hawn-kurt-russell-old-money-cabinets"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "headline": "Personal life of Clint Eastwood",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Clint_Eastwood",
+    "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+    "https://en.wikipedia.org/wiki/Scott_Eastwood",
+    "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
    ],
    "date": "2026-12-25"
   }
