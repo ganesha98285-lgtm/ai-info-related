@@ -616,7 +616,8 @@
   "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch... #shorts",
   "Kurt Russell, 75, cuts a stylish figure in snowy Aspen —... #shorts",
   "Personal life of Clint Eastwood #shorts",
-  "Matthew Stafford Says His Family Is Celebrating Christmas a... #shorts"
+  "Matthew Stafford Says His Family Is Celebrating Christmas a... #shorts",
+  "He's been laid off 6 times, including twice by Microsoft. Now... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1234,7 +1235,8 @@
   "Nobody saw this coming today.",
   "Here is the update you actually need.",
   "Stay till the end for the part people missed.",
-  "Here is what just happened."
+  "Here is what just happened.",
+  "Everyone is talking about this today."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4843,7 +4845,13 @@
   "Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game",
   "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit &nbsp;&nbsp; Notebookcheck Got a gamer on your holiday list?",
   "We've got you covered &nbsp;&nbsp; NPR Our Holiday Sale Is Here: A Whole World of Holiday Savings on PC Games &nbsp;&nbsp; Green Man Gaming Epic Games Holiday Sale 2026:",
-  "We cover this beat every single day, which means you will see the follow up here first."
+  "We cover this beat every single day, which means you will see the follow up here first.",
+  "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings.",
+  "From AI to unlimited PTO, why some tech workers are thinking twice about taking a vacation &nbsp;&nbsp; Business Insider",
+  "Save this one so you can come back to it when the next update lands.",
+  "That is the headline people are reacting to right now.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing."
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -10107,7 +10115,15 @@
   "px8170432": "2026-12-26",
   "px7660181": "2026-12-26",
   "px41755448": "2026-12-26",
-  "px8559177": "2026-12-26"
+  "px8559177": "2026-12-26",
+  "px8474632": "2026-12-26",
+  "px39912799": "2026-12-26",
+  "px34747333": "2026-12-26",
+  "px10436065": "2026-12-26",
+  "px35041474": "2026-12-26",
+  "px7652294": "2026-12-26",
+  "px35828195": "2026-12-26",
+  "px7125845": "2026-12-26"
  },
  "thumb_styles": {
   "0-0": 13,
@@ -10143,7 +10159,7 @@
   "3-6": 13,
   "3-7": 13,
   "4-0": 13,
-  "4-1": 12,
+  "4-1": 13,
   "4-2": 12,
   "4-3": 12,
   "4-4": 12,
@@ -15028,6 +15044,14 @@
    "video_id": "Wg-Hg25SQJs",
    "title": "Matthew Stafford Says His Family Is Celebrating Christmas a... #shorts",
    "hook": "Here is what just happened.",
+   "date": "2026-12-26",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "D325LPQenhg",
+   "title": "He's been laid off 6 times, including twice by Microsoft. Now... #shorts",
+   "hook": "Everyone is talking about this today.",
    "date": "2026-12-26",
    "views": 0,
    "likes": 0
@@ -20710,6 +20734,15 @@
     "https://people.com/matthew-staffords-family-celebrating-christmas-late-12410795",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZ1VDN1SGIzcnVwQUZHQlZNcTRwTHJCQlhGZ245aDhEVXBSWmI2dy1GdUpSbDdpSFNjdTdLYWhlblNaZy1xVjJsY054YjNHRGRxVHQtU1VzM1ZiNEJjSFVlb3d2R002czFTQlJ5TkVHTmtIRVd1RXVKYlpybi1laW1icEUzemZRQ3FQWmIwU3VQZ3BBQkd0ZkdtT29rVzB5R0l6MUNyT1ZUaDdmWmotUFhLS0YwZlA5ZkpJdThXdzRJbkU?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd29mZURLWkRNU0gtNDRhcFQzYTBsWGNSc3A3dFBrYzV4a0JSLWxXa3pjbS1DUTczQWZLYVh4REFFQWJUWmljTGRma0ltYnEtLWZOb2FvSXdVNm9JMHdPT2tqY19GRFUta3VrSGgtOTktclViMFdQaC1yVFdLb01JYk9kLWVzMmU4ei1lTzlraEI4MnBBbFJXYVpScS1ERU9mRTYyeFhxSkc3NjFBQTNVc3FXS3hKYjdQYVNHSVplMlFJRktuU0I4?oc=5"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "headline": "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings.",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3owb0w0U2hzTWZnWnc4TGpyQ3VGektVenpvX3N2X2doOFVWOXZnVFlIZzlTQUxORHRrTzBTM2hoNjdxMDc2Mmxrbm9zcl9OUjVvS2FFS1ZFSjVEekw1b09SZXpnajVYb0ZVdHMtT1NyZ21NWlRqd3RaYlRvaUMyUTRiWS1MNnhPUnc?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlJXRzRXS3d2QV9mODlDblZHNTZyRWF3VldPUWc0YWN3TnVWVXh4MzFlT2hNR3RhZE5fVjhjcmRsakEwdG8wZDRuUGhuaDRrY1lkaFV4X3lMakZTZlpZRHI0c1RjUW5Qdm1qa1pUZWRtTkkyMERTdkZEejZXOEdvQzQ0TUEtNEE?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU5FdmFENXBNZFUzVDF1WlZTUjNLMXUtZWhBSjBhcGxXYlY3c3VEbzkzRHpNUDVnQU1ucE9HNE5zUFkyb1BxZzhjRTdQbU9zN0pQWG5JU1l4UkY1RHBiZERrckZwcFJZYzZrRGJRWGJscE5UVzNEcEJkdlI5UEwxOGZod2ZkMWVtaC1uVnNFcU0yV0FyR1JZU25odFZuNGJkUXRrejF6eHNrUHktMHZ2WA?oc=5"
    ],
    "date": "2026-12-26"
   }
