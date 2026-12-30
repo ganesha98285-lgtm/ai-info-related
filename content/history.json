@@ -631,7 +631,8 @@
   "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip... #shorts",
   "Nate Bargatze Discusses Stand-Up World Record, Netflix Special #shorts",
   "Elizabeth Holmes lawyers ask judge to throw out fraud conviction #shorts",
-  "SpaceX launch latest: Elon Musk's firm achieves world-first... #shorts"
+  "SpaceX launch latest: Elon Musk's firm achieves world-first... #shorts",
+  "2026 FIDE Blitz World Championships Day 1: Niemann Leads World... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1264,7 +1265,8 @@
   "This is blowing up right now.",
   "This changed in the last few hours.",
   "This just moved the whole market.",
-  "Everyone is talking about this today."
+  "Everyone is talking about this today.",
+  "This is blowing up right now."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4963,7 +4965,11 @@
   "It is worth watching how the reaction to this develops over the next couple of days.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
-  "If you only remember one thing from the feed today, let it be this particular story right here."
+  "If you only remember one thing from the feed today, let it be this particular story right here.",
+  "2026 FIDE Blitz World Championships Day 1: Niemann Leads World Blitz, Song Leads Women With 7-Game Streak",
+  "Birds of a different feather photo of the day for Dec.",
+  "29, 2026 &nbsp;&nbsp; Space 'Short stack' of giant SLS rocket rolls out photo of the day for Dec.",
+  "28, 2026 &nbsp;&nbsp; Space Artemis III SLS Short Stack Arrives at Pad for Tanking Test &nbsp;&nbsp; NASA (.gov) NASA moon rocket rolled out for launch pad fueling test &"
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -10347,10 +10353,15 @@
   "px6344467": "2026-12-29",
   "px7102473": "2026-12-29",
   "px39417737": "2026-12-29",
-  "px8798804": "2026-12-29"
+  "px8798804": "2026-12-29",
+  "px28010460": "2026-12-30",
+  "px30296083": "2026-12-30",
+  "px35047402": "2026-12-30",
+  "px39130215": "2026-12-30",
+  "px32410878": "2026-12-30"
  },
  "thumb_styles": {
-  "0-0": 13,
+  "0-0": 14,
   "0-1": 13,
   "0-2": 13,
   "0-3": 13,
@@ -15389,6 +15400,14 @@
    "title": "SpaceX launch latest: Elon Musk's firm achieves world-first... #shorts",
    "hook": "Everyone is talking about this today.",
    "date": "2026-12-29",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "nAcivgZjOGw",
+   "title": "2026 FIDE Blitz World Championships Day 1: Niemann Leads World... #shorts",
+   "hook": "This is blowing up right now.",
+   "date": "2026-12-30",
    "views": 0,
    "likes": 0
   }
@@ -21206,6 +21225,16 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5"
    ],
    "date": "2026-12-29"
+  },
+  {
+   "headline": "2026 FIDE Blitz World Championships Day 1: Niemann Leads World Blitz, Song Leads Women With 7-Game Streak",
+   "urls": [
+    "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRHowQUZfanI1aHFjb2RUQTBRWEljNEJqYmhKWjBxak9JckF2dm8tcy1SNHZqNXNiZFFaeFBaX2xqZU51a2drRzh4OWZvODRqVmFjQURPTG5aS2pjRmtHVGl1SFBIX0cxRmVNYg?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUFNVm9EVWRWTXdwZWQyVEw3SXpYUnNxMHpsamhLR1J3aHV1ZHBIZ3MzWTFROTNvNnFOYTlqQm5tanlQNmlsY21kWEFkamJwa2Rsc1hKZ09XMlZHRGc3d1hIaTZQYlo4MDJFRkZnZVpqalVSWXF4UzRpdkIzcG9LMXlzMDdxTnpEQU5SSmo4U3JvaDNlT0VINlZ1YlNUNzFHS1FFT0pJU0cxcHFz?oc=5"
+   ],
+   "date": "2026-12-30"
   }
  ]
 }
