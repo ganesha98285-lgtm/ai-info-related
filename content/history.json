@@ -635,7 +635,9 @@
   "2026 FIDE Blitz World Championships Day 1: Niemann Leads World... #shorts",
   "Charlie Munger Said He'd Advise a Busy Surgeon to 'Work an... #shorts",
   "Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The... #shorts",
-  "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’... #shorts"
+  "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’... #shorts",
+  "Kaigene’s $55M Series B anchors eight-company funding surge in... #shorts",
+  "FAA strikes deal for potential stake in AI firm Air Space... #shorts"
  ],
  "hooks": [
   "Bitcoin return threshold",
@@ -1272,7 +1274,9 @@
   "This is blowing up right now.",
   "Here is what just happened.",
   "Everyone is talking about this today.",
-  "Everyone is talking about this today."
+  "Everyone is talking about this today.",
+  "Everyone is talking about this today.",
+  "Nobody saw this coming today."
  ],
  "ideas": [
   "Strategy overhauls bitcoin metrics",
@@ -4991,7 +4995,18 @@
   "If you only remember one thing from the feed today, let it be this particular story right here.",
   "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
   "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
-  "Details like these get quoted out of context all the time, so the original sources are linked below."
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "Kaigene’s $55M Series B anchors eight-company funding surge in Montgomery County, Maryland",
+  "Details like these get quoted out of context all the time, so the original sources are linked below.",
+  "Save this one so you can come back to it when the next update lands.",
+  "Plenty of people are still catching up on this one, so here is the short version worth knowing.",
+  "Kaigene’s $55M Series B anchors eight-company funding surge in Montgomery County, Maryland &nbsp;&nbsp; Technical.ly",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+  "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor &nbsp;&nbsp; WSJ FAA strikes deal for potential stake in AI firm Air Space Intelligence &nbsp;&nbsp; CNBC",
+  "This is the part most people scrolled past.",
+  "There is a lot of noise around this one, so we are sticking strictly to what the sources reported.",
+  "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor &nbsp;&nbsp; WSJ FAA strikes deal for potential stake in AI firm Air Space Intelligence &nbsp;&nbsp; CNBC FAA finalizes deal for potential 10% stake in AI s"
  ],
  "idea_keys": [],
  "idea_key_dates": {},
@@ -10405,15 +10420,26 @@
   "px6585096": "2026-12-31",
   "px36643081": "2026-12-31",
   "px6585098": "2026-12-31",
-  "px39408084": "2026-12-31"
+  "px39408084": "2026-12-31",
+  "px41988563": "2026-12-31",
+  "px38984647": "2026-12-31",
+  "px8852991": "2026-12-31",
+  "px8852992": "2026-12-31",
+  "px30221302": "2026-12-31",
+  "px35517081": "2026-12-31",
+  "px36921441": "2026-12-31",
+  "px35163081": "2026-12-31",
+  "px5897670": "2026-12-31",
+  "px6549293": "2026-12-31",
+  "px34068294": "2026-12-31"
  },
  "thumb_styles": {
   "0-0": 14,
   "0-1": 14,
   "0-2": 14,
   "0-3": 14,
-  "0-4": 13,
-  "0-5": 13,
+  "0-4": 14,
+  "0-5": 14,
   "0-6": 13,
   "0-7": 13,
   "1-0": 13,
@@ -15478,6 +15504,22 @@
    "video_id": "C4xAYzrDn-I",
    "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’... #shorts",
    "hook": "Everyone is talking about this today.",
+   "date": "2026-12-31",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "sE-G4OjGSWg",
+   "title": "Kaigene’s $55M Series B anchors eight-company funding surge in... #shorts",
+   "hook": "Everyone is talking about this today.",
+   "date": "2026-12-31",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "video_id": "FfC3XnIt3p4",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space... #shorts",
+   "hook": "Nobody saw this coming today.",
    "date": "2026-12-31",
    "views": 0,
    "likes": 0
@@ -21331,6 +21373,22 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "headline": "Kaigene’s $55M Series B anchors eight-company funding surge in Montgomery County, Maryland",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjZkZ0lIYy1jTll5TTNhSmF4a0MxSm5xNWhZV2VleGFuSDhrSXlNOUVKQVc2c09fMmtqR3IxY3ZnX1JBS1NuQWRGV1ZYUUYyZE5iN2l5Z1J0YVRNc1dsOGo0V0F5RkVwWlRxbDhiTzI1ajJzdVBmTHBOWGs3VHRya0YzNHpaUkFTSW51bXNNYmE4cTRVYkxR?oc=5",
+    "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklaZHJqNkwzRlV0NE1zak44Tkl5YW1oWWJaSFJlckpnSERQYzNEXzg5YU91em56Q1BxU1UzalFCTFJ4dkZ0YnFvYjNaaGRqRjFtaVVCTHl2ZnprZlp1THJTWGM1RmFYVF9rX00yQlF5dk1TRlFvcGEwZ05QMGp3S0ZXOTJUWklkVkp4cnpMZER5QjZIREREUUtzbnRoSDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
    ],
    "date": "2026-12-31"
   }
